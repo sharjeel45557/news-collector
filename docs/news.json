@@ -1,211 +1,229 @@
 {
-  "generated": "2026-12-25T21:56:59Z",
+  "generated": "2026-12-26T02:19:41Z",
   "lead": {
-    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-    "published": "2026-12-25T21:15:05Z",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "published": "2026-12-26T02:03:46Z",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
     "source": "BBC News",
     "section": "World"
   },
   "top": [
     {
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-      "summary": "",
-      "published": "2026-12-25T21:20:03Z",
-      "image": "https://content-media.investing.com/news/LYNXMPEA7S070_M.jpg",
-      "source": "Investing.com",
-      "section": "Markets"
-    },
-    {
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "published": "2026-12-25T21:14:34Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-      "source": "BBC News",
-      "section": "World"
-    },
-    {
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "published": "2026-12-25T21:05:57Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "section": "Business"
-    }
-  ],
-  "latest": [
-    {
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "published": "2026-12-25T21:01:04Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
-      "source": "BBC News",
-      "section": "Culture"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "summary": "",
-      "published": "2026-12-25T21:00:20Z",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg",
-      "source": "Investing.com",
-      "section": "Markets"
-    },
-    {
-      "title": "UK homeless remain on streets despite PM’s festive pledge",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-      "published": "2026-12-25T20:56:10Z",
-      "image": null,
-      "source": "Al Jazeera",
-      "section": "World"
-    },
-    {
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-      "published": "2026-12-25T20:51:52Z",
-      "image": null,
-      "source": "Al Jazeera",
-      "section": "World"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "published": "2026-12-25T20:30:00Z",
-      "image": "https://images.mktw.net/im-88436405",
-      "source": "MarketWatch",
-      "section": "Markets"
-    },
-    {
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "published": "2026-12-25T20:18:38Z",
-      "image": null,
-      "source": "Al Jazeera",
-      "section": "World"
-    },
-    {
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "published": "2026-12-25T20:12:52Z",
-      "image": null,
-      "source": "Al Jazeera",
-      "section": "World"
-    },
-    {
-      "title": "New York governor extends moratorium on datacenters until end of 2027",
-      "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-      "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue reading...",
-      "published": "2026-12-25T20:12:36Z",
-      "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b",
-      "source": "The Guardian",
-      "section": "World"
-    },
-    {
-      "title": "Wembanyama pours in 41 as Spurs edge Knicks in Christmas Day NBA finals rematch",
-      "link": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-      "summary": "San Antonio hold off New York 93-91 at the Garden Wembanyama seals victory with late four-point play Defending champions slip below .500 at 15-16 Victor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Friday in the first meeting between the teams since the NBA finals. The 7ft 4in superstar from France wouldn’t let the Knicks complete the kind of comeback they made repeatedly while beating the Spurs in five games in June. He made the biggest basket of the game with the Spurs protecting a one-point lead with just over a minute remaining, hitting a three-pointer while drawing Karl-Anthony Towns’ sixth foul. He added the free throw for an 85-80 lead with 1:03 to play. Continue reading...",
-      "published": "2026-12-25T20:12:19Z",
-      "image": "https://i.guim.co.uk/img/media/ed45a6bbefda65b54a39ab7af19e84f71c969039/632_0_4281_3427/master/4281.jpg?width=140&quality=85&auto=format&fit=max&s=19621b12a4695d0e481083d431a1fbd6",
+      "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+      "link": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+      "summary": "Updates from the Boxing Day Test at the MCG Get our newsletter The Spin | Get in touch on email New Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve gone with the durable man. Duffy gone as well. Henry and Jamieson return. Australia Travis Head Jake Weatherald Jack Clayton Steve Smith Cameron Green Josh Inglis Alex Carey + Pat Cummins * Todd Murphy Scott Boland Josh Hazlewood Continue reading...",
+      "published": "2026-12-26T01:59:28Z",
+      "image": "https://i.guim.co.uk/img/media/bc99a760ef6de60a49ac8850599123af2b32c006/118_0_4003_3203/master/4003.jpg?width=140&quality=85&auto=format&fit=max&s=c7239f834e9dd31d23f4dfe55b20513d",
       "source": "The Guardian",
       "section": "Sports"
     },
     {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "summary": "“Her employer does not offer any retirement plan.”",
-      "published": "2026-12-25T20:12:00Z",
-      "image": "https://images.mktw.net/im-85577589",
-      "source": "MarketWatch",
+      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+      "summary": "",
+      "published": "2026-12-26T01:36:21Z",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg",
+      "source": "Investing.com",
       "section": "Markets"
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "published": "2026-12-26T00:15:05Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "source": "BBC News",
+      "section": "Technology"
+    }
+  ],
+  "latest": [
+    {
+      "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+      "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+      "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
+      "published": "2026-12-26T02:10:15Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Follow live: Rams hold lead after Blake Corum's TD rush",
+      "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "summary": "null",
+      "published": "2026-12-26T01:58:23Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Bears clinch playoff berth with wild win over Packers",
+      "link": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
+      "summary": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
+      "published": "2026-12-26T01:48:17Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+      "link": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+      "summary": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the top seed.",
+      "published": "2026-12-26T01:27:35Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+      "published": "2026-12-26T01:27:27Z",
+      "image": null,
+      "source": "Al Jazeera",
+      "section": "World"
+    },
+    {
+      "title": "Trent to sign with Blazers after being released by Bucks, sources say",
+      "link": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+      "summary": "The Bucks released Gary Trent Jr. on Friday and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN.",
+      "published": "2026-12-26T01:17:56Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+      "link": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+      "summary": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+      "published": "2026-12-26T01:17:56Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
+      "link": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "summary": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+      "published": "2026-12-26T01:17:56Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "Seahawks RB Mixon to play for first time in 23 months vs. Rams",
+      "link": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+      "summary": "Seahawks elevated RB Joe Mixon off their practice squad, and he played against the Rams on Friday night.",
+      "published": "2026-12-26T01:17:56Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
+    },
+    {
+      "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
+      "link": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+      "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks.",
+      "published": "2026-12-26T01:17:56Z",
+      "image": null,
+      "source": "ESPN",
+      "section": "Sports"
     }
   ],
   "sections": {
     "World": [
       {
-        "title": "UK homeless remain on streets despite PM’s festive pledge",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-        "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-        "published": "2026-12-25T20:56:10Z",
+        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+        "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+        "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+        "published": "2026-12-26T01:27:27Z",
         "image": null,
         "source": "Al Jazeera",
         "section": "World"
       },
       {
-        "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-        "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-        "published": "2026-12-25T20:51:52Z",
+        "title": "Israeli military officer tells class to shoot four-year-old children",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+        "summary": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+        "published": "2026-12-26T01:08:32Z",
         "image": null,
         "source": "Al Jazeera",
         "section": "World"
       },
       {
-        "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-        "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-        "published": "2026-12-25T20:18:38Z",
+        "title": "Iranians mark Christmas amid war and economic hardship",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+        "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+        "published": "2026-12-26T01:01:03Z",
         "image": null,
         "source": "Al Jazeera",
         "section": "World"
       },
       {
-        "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-        "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-        "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-        "published": "2026-12-25T20:12:52Z",
+        "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+        "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+        "published": "2026-12-26T00:28:49Z",
         "image": null,
         "source": "Al Jazeera",
         "section": "World"
       },
       {
-        "title": "New York governor extends moratorium on datacenters until end of 2027",
-        "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-        "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue reading...",
-        "published": "2026-12-25T20:12:36Z",
-        "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b",
-        "source": "The Guardian",
-        "section": "World"
-      },
-      {
-        "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-        "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-        "published": "2026-12-25T19:45:43Z",
+        "title": "King Charles warns of technology’s potential for harm in Christmas message",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+        "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+        "published": "2026-12-26T00:19:26Z",
         "image": null,
         "source": "Al Jazeera",
         "section": "World"
       },
       {
-        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-        "published": "2026-12-25T19:26:38Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
-        "source": "BBC News",
+        "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+        "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+        "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
+        "published": "2026-12-26T00:15:15Z",
+        "image": null,
+        "source": "The New York Times",
         "section": "World"
       },
       {
-        "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-        "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-        "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
-        "published": "2026-12-25T19:26:08Z",
-        "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
+        "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+        "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+        "published": "2026-12-26T00:00:00Z",
+        "image": null,
+        "source": "Al Jazeera",
+        "section": "World"
+      },
+      {
+        "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+        "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+        "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+        "published": "2026-12-25T23:55:27Z",
+        "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
         "source": "The New York Times",
         "section": "World"
       }
     ],
     "Business": [
+      {
+        "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+        "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+        "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+        "published": "2026-12-25T22:56:26Z",
+        "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
+        "source": "The New York Times",
+        "section": "Business"
+      },
+      {
+        "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+        "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+        "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+        "published": "2026-12-25T21:05:57Z",
+        "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+        "source": "The New York Times",
+        "section": "Business"
+      },
       {
         "title": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
         "link": "https://fortune.com/2026/12/25/king-charles-pope-leo-christmas-ai-warning-jensen-huang/",
@@ -220,7 +238,7 @@
         "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
         "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
         "published": "2026-12-25T15:34:32Z",
-        "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X.jpg",
+        "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
         "source": "The New York Times",
         "section": "Business"
       },
@@ -259,27 +277,18 @@
         "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2208317443.jpg?w=2048",
         "source": "Fortune",
         "section": "Business"
-      },
-      {
-        "title": "In Chris Farley’s memory, his cousin, the CEO of $50 billion Ford, spends the Christmas season visiting a Detroit homeless center with a classroom named for the SNL star",
-        "link": "https://fortune.com/2026/12/25/ford-ceo-jim-farley-chris-farley-snl-christmas-homeless-center-detroit/",
-        "summary": "Jim Farley visits Detroit’s Pope Francis Center at Christmastime. A recovery classroom there carries his cousin’s name.",
-        "published": "2026-12-25T12:00:00Z",
-        "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/jim-farley-ford-ceo.jpg?w=2048",
-        "source": "Fortune",
-        "section": "Business"
-      },
-      {
-        "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-        "link": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-        "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-        "published": "2026-12-25T11:58:54Z",
-        "image": null,
-        "source": "The New York Times",
-        "section": "Business"
       }
     ],
     "Markets": [
+      {
+        "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+        "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+        "summary": "",
+        "published": "2026-12-25T21:20:03Z",
+        "image": "https://content-media.investing.com/news/LYNXMPEA7S070_M.jpg",
+        "source": "Investing.com",
+        "section": "Markets"
+      },
       {
         "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
         "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
@@ -342,18 +351,27 @@
         "image": "https://images.mktw.net/im-83833120",
         "source": "MarketWatch",
         "section": "Markets"
-      },
-      {
-        "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
-        "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-        "summary": "",
-        "published": "2026-12-25T16:36:23Z",
-        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg",
-        "source": "Investing.com",
-        "section": "Markets"
       }
     ],
     "Technology": [
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+        "published": "2026-12-25T23:45:00Z",
+        "image": null,
+        "source": "TechCrunch",
+        "section": "Technology"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "published": "2026-12-25T23:25:29Z",
+        "image": null,
+        "source": "TechCrunch",
+        "section": "Technology"
+      },
       {
         "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
         "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
@@ -406,24 +424,6 @@
         "published": "2026-12-25T11:00:28Z",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
         "source": "Ars Technica",
-        "section": "Technology"
-      },
-      {
-        "title": "Folding Phones Finally Broke Through in 2026",
-        "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-        "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-        "published": "2026-12-25T11:00:00Z",
-        "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
-        "source": "Wired",
-        "section": "Technology"
-      },
-      {
-        "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-        "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-        "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-        "published": "2026-12-25T11:00:00Z",
-        "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
-        "source": "Wired",
         "section": "Technology"
       }
     ],
@@ -503,79 +503,97 @@
     ],
     "Sports": [
       {
-        "title": "Wembanyama pours in 41 as Spurs edge Knicks in Christmas Day NBA finals rematch",
-        "link": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-        "summary": "San Antonio hold off New York 93-91 at the Garden Wembanyama seals victory with late four-point play Defending champions slip below .500 at 15-16 Victor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Friday in the first meeting between the teams since the NBA finals. The 7ft 4in superstar from France wouldn’t let the Knicks complete the kind of comeback they made repeatedly while beating the Spurs in five games in June. He made the biggest basket of the game with the Spurs protecting a one-point lead with just over a minute remaining, hitting a three-pointer while drawing Karl-Anthony Towns’ sixth foul. He added the free throw for an 85-80 lead with 1:03 to play. Continue reading...",
-        "published": "2026-12-25T20:12:19Z",
-        "image": "https://i.guim.co.uk/img/media/ed45a6bbefda65b54a39ab7af19e84f71c969039/632_0_4281_3427/master/4281.jpg?width=140&quality=85&auto=format&fit=max&s=19621b12a4695d0e481083d431a1fbd6",
-        "source": "The Guardian",
+        "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+        "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+        "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
+        "published": "2026-12-26T02:10:15Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
-        "link": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
-        "summary": "Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your beard, hat askew, stinking of sherry, meat grease and trapped rage. You’ll be fine! Probably! Just going to tiptoe off over here now and cram a few more handfuls of kitchen-bin After Eights into my mouth, watch 10 minutes of a forgotten Dalton-era Bond called Tomorrow Always Fingers and think about the incredible Boxing Day deals on a wide range of insinkerator units at Appliance Panic Madhouse. And feel, just for a moment, that familiar, ritual sense of relief. Continue reading...",
-        "published": "2026-12-25T17:00:01Z",
-        "image": "https://i.guim.co.uk/img/media/4f5cbb5ccfdfe0f491d4d4221679e98f5e813e5c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=96708366edbfa0a9146e0cb2f8c59d62",
-        "source": "The Guardian",
+        "title": "Follow live: Rams hold lead after Blake Corum's TD rush",
+        "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+        "summary": "null",
+        "published": "2026-12-26T01:58:23Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-        "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-        "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest football clubs in the world. Manchester United are bottom of the top flight at Christmas . It has been a stunning decline after finishing third last season. The last 10 teams to occupy 20th place on 25 December were either promoted or finished no higher than ninth in the previous campaign. Teams rarely tumble so far, so fast. Continue reading...",
-        "published": "2026-12-25T17:00:00Z",
-        "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&quality=85&auto=format&fit=max&s=1e871ad8102961c62741975f9d9a7298",
-        "source": "The Guardian",
+        "title": "Bears clinch playoff berth with wild win over Packers",
+        "link": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
+        "summary": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
+        "published": "2026-12-26T01:48:17Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
-        "link": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
-        "summary": "Fast-moving storms and waves mean ripped sails, bent masts and new adherents seeking a unique challenge Offshore racing on the open ocean is deemed among the biggest challenges in the sailing world. But every year, Lake Huron and Lake Michigan host two of the oldest and most challenging water events, in separate races that start in Port Huron, Michigan, and Chicago respectively, and end at Mackinac Island. Continue reading...",
-        "published": "2026-12-25T16:00:56Z",
-        "image": "https://i.guim.co.uk/img/media/967303509458ceeca396d8c546a5b15193334d87/404_0_3226_2581/master/3226.jpg?width=140&quality=85&auto=format&fit=max&s=b3c6792f7b48397c911c429fc8c2072f",
-        "source": "The Guardian",
+        "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+        "link": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+        "summary": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the top seed.",
+        "published": "2026-12-26T01:27:35Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
-        "link": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
-        "summary": "He ran 19.69 and later won African championship bronze Family say ‘passing has left a great void in our hearts’ Clarence Munyai, South Africa’s national 200 ⁠metres record holder, has died at the age of ⁠28, his ⁠family have ​said. Munyai set the record in 2018, clocking ⁠19.69 seconds in Pretoria, and won the 200m bronze ⁠medal at the 2022 African ​Championships in Mauritius. Continue reading...",
-        "published": "2026-12-25T15:38:56Z",
-        "image": "https://i.guim.co.uk/img/media/7ef0ce0866a22f067bd039e602cdea104838aeb9/484_321_3883_3107/master/3883.jpg?width=140&quality=85&auto=format&fit=max&s=ab0cb7065f2ba4713ce0730a4e72a7d4",
-        "source": "The Guardian",
+        "title": "Trent to sign with Blazers after being released by Bucks, sources say",
+        "link": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+        "summary": "The Bucks released Gary Trent Jr. on Friday and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN.",
+        "published": "2026-12-26T01:17:56Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "When England's players held a Christmas panto",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
-        "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
-        "published": "2026-12-25T12:04:29Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
-        "source": "BBC Sport",
+        "title": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+        "link": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+        "summary": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+        "published": "2026-12-26T01:17:56Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "66 goals in 10 games - the most remarkable day in English football history?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-        "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-        "published": "2026-12-25T12:02:24Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-        "source": "BBC Sport",
+        "title": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
+        "link": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+        "summary": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+        "published": "2026-12-26T01:17:56Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       },
       {
-        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-        "link": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
-        "summary": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was deployed at right-back in Liverpool’s win against Tottenham on Saturday , captaining the team in the absence of Virgil van Dijk, who is expected to be missing again at Hull on Boxing Day with a knee problem. The Hungary captain was shifted into defence several times by Arne Slot last season but had kept his favoured midfield role under Iraola. Continue reading...",
-        "published": "2026-12-25T12:00:52Z",
-        "image": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=140&quality=85&auto=format&fit=max&s=fe4411cfe7b0b8cffa8d088812db8219",
-        "source": "The Guardian",
+        "title": "Seahawks RB Mixon to play for first time in 23 months vs. Rams",
+        "link": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+        "summary": "Seahawks elevated RB Joe Mixon off their practice squad, and he played against the Rams on Friday night.",
+        "published": "2026-12-26T01:17:56Z",
+        "image": null,
+        "source": "ESPN",
         "section": "Sports"
       }
     ],
     "Culture": [
+      {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "summary": "Amanda sets out to host the most bougie-cool Christmas soiree ever – and, of course, it’s carnage! She’s the comedy gift that may never stop giving It’s Christmas Eve in a quite nice part of north-west London, and Amanda (Lucy Punch) has driven her somewhat challenging mother Felicity (Joanna Lumley) to the airport to spend Christmas abroad, leaving Amanda to focus on simple traditions. A tree, some festive candles and an elegant seasonal wreath: all have been lovingly arranged, displayed and, once they’ve been Instagrammed, packed back up and readied for a series of tense encounters with tinsel-clad shop assistants as Amanda tries to score a refund. Amanda’s pretence at bougie cool is the inexhaustible fuel for a comedy penned by Holly Walsh and Laurence Rickard – and while her Christmas may be lacking in virtually every traditional element, the seasonal episode of Amandaland is an exercise in hitting every target a Christmas special should hit. It needs all the cast together in chaos, with a little something extra. That arrives in the form of Amanda’s old school pal Millie, who is played by Daisy Haggard and is therefore almost certainly trouble. Haggard can of course play anything a script requires, but one of her core talents is embodying smiling, vaguely evil-eyed women whose boasts and compliments are all daggers. Here is one such. Continue reading...",
+        "published": "2026-12-25T22:10:04Z",
+        "image": "https://i.guim.co.uk/img/media/7fca1932c2a199a821979b7c6286e4a84547dc70/0_0_3571_2857/master/3571.jpg?width=140&quality=85&auto=format&fit=max&s=3d0b712faf7ab853ba89353f2775b804",
+        "source": "The Guardian",
+        "section": "Culture"
+      },
+      {
+        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+        "summary": "This grittier wartime prequel is set against blitz rubble and sirens. But there is still so much love and compassion at every turn – it will even tug on the most robust heartstrings In many households, it simply wouldn’t be Christmas without Call the Midwife. Since 2012, it has been a festive constant – not even pausing during the pandemic. Except this year, things look a little different at Nonnatus House. We’ve gone back in time, to 1939, for a prequel: Sisters in Arms, still following the midwives and nuns of Poplar, but now on the brink of the second world war. It is with mild trepidation that many might tune in. After all, Christmas is a time for tradition not change. It’s the TV equivalent of swapping turkey for trout. Where are Vanessa Redgrave’s dulcet tones narrating nurse Jenny Lee, the midwife upon whose memoirs the early series were based? Gone too are other familiar favourites: Miranda Hart’s Chummy, Helen George’s Trixie, Laura Main’s Shelagh. Continue reading...",
+        "published": "2026-12-25T21:10:02Z",
+        "image": "https://i.guim.co.uk/img/media/974fdb397885ef16606fb87c7d1d8f6b360f6348/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=1d8c8052d6200244674e16403a8670df",
+        "source": "The Guardian",
+        "section": "Culture"
+      },
       {
         "title": "Bruce Willis' wife calls for US dementia registry",
         "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
@@ -604,15 +622,6 @@
         "section": "Culture"
       },
       {
-        "title": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
-        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/25/strictly-come-dancing-christmas-special-2026-join-in-the-cha-cha-chat",
-        "summary": "Happy Strictmas, glitterati! With six ghosts of Christmas past, the first festive special for hosts Emma, Josh and Johannes and the final farewell from Neil Jones, expect much excitement and a Santa sackful of 10s Merry Strictmas, glitterati! I hope you’re all enjoying some comfort, joy and jivin’ around the tree. You’ve got one more sparkly gift to unwrap, in the shape of this year’s Strictly Come Dancing Christmas Special. For dance devotees, it truly is the most wonderful time. It’s a mere six days since Tabby Stoecker and Mark Karmalita lifted the fabled glitterball trophy in the 2026 grand final. Now prepare to catch the Polar Express back to Elstree Studios. The fab-u-lous festive edition airs at 5.20pm on BBC One. There’s no live blog but we’ve opened the comments below so you can cha-cha-chat and spread some sequin-spangled cheer. Continue reading...",
-        "published": "2026-12-25T16:50:57Z",
-        "image": "https://i.guim.co.uk/img/media/b4d49e64c637858f804764923c289a9353a9b656/230_0_3413_2731/master/3413.jpg?width=140&quality=85&auto=format&fit=max&s=e798f81b310f07fe3492b2be60f47475",
-        "source": "The Guardian",
-        "section": "Culture"
-      },
-      {
         "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
         "link": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
         "summary": "Poor Bill Nighy … why did he agree to appear in this asinine romance-based wildlife show? It seems to exist only to fill a gap in Christmas schedules “Hello,” says Bill Nighy, wearily. He’s here to tell us about the love lives of animals, because it’s Christmas and the script from which he is compelled to read includes things like “it’s Christmas” and “albatrosses care more about companionship than categories”. Nighy sounds bleary and bewildered, as if he has just woken from a fever dream in which he was forced to watch rams repeatedly hoof each other in the balls to the strains of Chappell Roan’s Pink Pony Club. Nevertheless, he reads on. “Is love really … all around ? To find out, we’re going on an adventure to meet nature’s wildest rogues and romantics. “But brace yourselves,” he says, as two elephant seals slam into one another like angry blancmanges. “If you think human romance is hard … you ain’t seen nothin’ yet !” This is true. I certainly ain’t seen nothin’ like Love Naturally, a laborious wildlife documentary that is as tawdry as it is irritatin’. Continue reading...",
@@ -637,15 +646,6 @@
         "published": "2026-12-25T15:24:39Z",
         "image": null,
         "source": "The New York Times",
-        "section": "Culture"
-      },
-      {
-        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-        "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-        "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-        "published": "2026-12-25T15:19:36Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
-        "source": "BBC News",
         "section": "Culture"
       }
     ]
